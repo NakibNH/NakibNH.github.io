@@ -8,7 +8,7 @@ const WORK = [
  {
   "id": "brand",
   "name": {
-   "en": "Ads & brand videos",
+   "en": "Ads & Brand Videos",
    "bn": "বিজ্ঞাপন ও ব্র্যান্ড ভিডিও"
   },
   "note": {
@@ -61,7 +61,7 @@ const WORK = [
  {
   "id": "story",
   "name": {
-   "en": "Talking-head & story videos",
+   "en": "Talking-Head & Story Videos",
    "bn": "কথা ও গল্পের ভিডিও"
   },
   "note": {
@@ -166,7 +166,7 @@ const WORK = [
  {
   "id": "home",
   "name": {
-   "en": "Remodeling & home",
+   "en": "Remodeling & Home",
    "bn": "রিমডেলিং ও ঘর"
   },
   "note": {
@@ -245,7 +245,7 @@ const WORK = [
  {
   "id": "cook",
   "name": {
-   "en": "Cooking animations",
+   "en": "Cooking Animations",
    "bn": "রান্নার অ্যানিমেশন"
   },
   "note": {
@@ -507,7 +507,7 @@ const WORK = [
  {
   "id": "motion",
   "name": {
-   "en": "Motion graphics & showreel",
+   "en": "Motion Graphics & Showreel",
    "bn": "মোশন গ্রাফিক্স ও শোরিল"
   },
   "note": {
