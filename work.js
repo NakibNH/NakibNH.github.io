@@ -507,28 +507,15 @@ const WORK = [
  {
   "id": "motion",
   "name": {
-   "en": "Motion graphics & reels",
-   "bn": "মোশন গ্রাফিক্স ও রিল"
+   "en": "Motion graphics & showreel",
+   "bn": "মোশন গ্রাফিক্স ও শোরিল"
   },
   "note": {
-   "en": "Titles, logos and earlier reels.",
-   "bn": "টাইটেল, লোগো আর আগের কিছু রিল।"
+   "en": "A showreel, animations, titles and logos.",
+   "bn": "শোরিল, অ্যানিমেশন, টাইটেল আর লোগো।"
   },
   "lead": 2,
   "items": [
-   {
-    "s": "title-intro-template",
-    "t": {
-     "en": "Title and intro template",
-     "bn": "টাইটেল ও ইন্ট্রো"
-    },
-    "d": {
-     "en": "A bright, bouncy title sequence.",
-     "bn": "উজ্জ্বল, প্রাণবন্ত টাইটেল অ্যানিমেশন।"
-    },
-    "sec": 7,
-    "a": 1.778
-   },
    {
     "s": "butterflies-animation-advanced-with-birds",
     "t": {
@@ -553,6 +540,19 @@ const WORK = [
      "bn": "এক মিনিটের কমে কালার, ট্র্যাকিং, ট্রানজিশন আর টাইটেল।"
     },
     "sec": 56,
+    "a": 1.778
+   },
+   {
+    "s": "title-intro-template",
+    "t": {
+     "en": "Title and intro template",
+     "bn": "টাইটেল ও ইন্ট্রো"
+    },
+    "d": {
+     "en": "A bright, bouncy title sequence.",
+     "bn": "উজ্জ্বল, প্রাণবন্ত টাইটেল অ্যানিমেশন।"
+    },
+    "sec": 7,
     "a": 1.778
    },
    {
