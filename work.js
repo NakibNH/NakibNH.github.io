@@ -308,16 +308,16 @@ const WORK = [
   "lead": 2,
   "items": [
    {
-    "s": "pii-ai-1-december-admission",
+    "s": "pii-ai-admission-form",
     "t": {
-     "en": "December Admission",
-     "bn": "ডিসেম্বরের ভর্তি"
+     "en": "How to Apply Online",
+     "bn": "অনলাইনে ভর্তির আবেদন"
     },
     "d": {
-     "en": "A family’s first visit, made to open the December admission drive.",
-     "bn": "একটি পরিবারের প্রথম স্কুল দেখা, ডিসেম্বরের ভর্তি শুরুর জন্য তৈরি।"
+     "en": "A campus tour that leads into the online admission form.",
+     "bn": "ক্যাম্পাস দেখানোর পর অনলাইন ভর্তি ফরম পূরণের নিয়ম।"
     },
-    "sec": 30,
+    "sec": 116,
     "a": 0.562
    },
    {
@@ -332,6 +332,19 @@ const WORK = [
     },
     "sec": 55,
     "a": 1.778
+   },
+   {
+    "s": "pii-ai-1-december-admission",
+    "t": {
+     "en": "December Admission",
+     "bn": "ডিসেম্বরের ভর্তি"
+    },
+    "d": {
+     "en": "A family’s first visit, made to open the December admission drive.",
+     "bn": "একটি পরিবারের প্রথম স্কুল দেখা, ডিসেম্বরের ভর্তি শুরুর জন্য তৈরি।"
+    },
+    "sec": 30,
+    "a": 0.562
    },
    {
     "s": "pii-ai-fatema",
@@ -461,19 +474,6 @@ const WORK = [
      "bn": "পাঠ্যক্রম, ক্লাসরুম আর ডে-কেয়ারের কথা জানান শিক্ষকেরা।"
     },
     "sec": 58,
-    "a": 0.562
-   },
-   {
-    "s": "pii-ai-admission-form",
-    "t": {
-     "en": "How to Apply Online",
-     "bn": "অনলাইনে ভর্তির আবেদন"
-    },
-    "d": {
-     "en": "A campus tour that leads into the online admission form.",
-     "bn": "ক্যাম্পাস দেখানোর পর অনলাইন ভর্তি ফরম পূরণের নিয়ম।"
-    },
-    "sec": 116,
     "a": 0.562
    },
    {
