@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>Nakib Hasan portfolio</title>
+<meta name="claude:search" content="A video editor's portfolio website with 12 selected videos, written in Bangla and grouped by type of work: commercials, remodeling, talking-head, animated cooking and school promotion. Visitors click clips on an editing-style timeline or browse the gallery, then watch in a pop-up player. Acid yellow and charcoal, like a video editing program.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="বিজ্ঞাপন, শর্টস, মোশন গ্রাফিক্স ও রান্নার অ্যানিমেশন: ফ্রিল্যান্স ভিডিও এডিটর Md. Nakib Hasan-এর বাছাই করা ১২টি কাজ।">
+<meta property="og:title" content="Md. Nakib Hasan, ফ্রিল্যান্স ভিডিও এডিটর">
+<meta property="og:description" content="বাছাই করা ১২টি ভিডিও দেখুন।">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34'%3E%3Crect width='34' height='34' rx='4' fill='%231a1a1c'/%3E%3Cg fill='none' stroke='%23e6ee3c' stroke-width='2.8'%3E%3Ccircle cx='10' cy='24' r='3.6'/%3E%3Ccircle cx='24' cy='24' r='3.6'/%3E%3Cpath d='M12 21 23 7M22 21 11 7'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wdth,wght@75..100,400..700&family=Oswald:wght@600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
+<style>
+:root{--y:#e6ee3c;--k:#1a1a1c;--p:#29292d;--w:#f6f6f2;--dim:#b9b9b4;--red:#ff4326}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color-scheme:dark;background:var(--k);color:var(--w);font:16.5px/1.65 "Noto Sans Bengali",sans-serif;overflow-x:clip}
+h1,h2,h3,nav,.tag{font-family:"Anek Bangla","Noto Sans Bengali",sans-serif}
+h1,h2{font-weight:600;font-stretch:88%;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(30px,3.6vw,42px)}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:start}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+@media(min-width:1350px){.in{padding-inline:0}}
+
+.top{background:var(--y);color:var(--k)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 20px Oswald,sans-serif}
+.logo svg{width:34px;height:34px}
+nav{display:flex;gap:6px}
+[hidden]{display:none!important}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;font-size:17px}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,44px);align-items:center;padding-block:18px 28px}
+.hero p{margin:14px 0 22px;font-size:18px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--k);color:var(--y);font:600 19px "Anek Bangla",sans-serif;text-decoration:none;border-radius:3px}
+.btn:hover{background:#000}
+.mon{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:4px;overflow:hidden;display:block}
+.mon video{width:100%;height:100%;object-fit:contain;display:block}
+.mon span{position:absolute;left:0;bottom:0;background:var(--k);color:var(--w);padding:6px 14px 7px;font-size:15px;font-weight:500}
+
+.tl{background:var(--p);color:var(--w)}
+.tl .sc{overflow-x:auto}
+.tr{position:relative;min-width:780px;padding:0 0 18px}
+.rule{height:26px;background:repeating-linear-gradient(90deg,#6b6b70 0 1px,transparent 1px 2.0833%) bottom/100% 7px no-repeat,repeating-linear-gradient(90deg,#a4a4a8 0 1px,transparent 1px 8.3333%) bottom/100% 14px no-repeat}
+.row{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;margin-top:5px;background:#202023}
+.clip{height:72px;border-radius:4px;overflow:hidden;position:relative;background-size:auto 100%;background-repeat:repeat-x;background-color:#444;box-shadow:inset 0 0 0 2px #0006}
+.clip b{position:absolute;inset:0 0 auto;padding:2px 8px 3px;font-size:14px;line-height:1.3;font-weight:600;background:var(--c);color:#141416;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clip:hover{filter:brightness(1.12)}
+.clip[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--y)}
+.clip[aria-pressed=true] b{background:var(--y)}
+.clip:focus-visible{outline-offset:-4px}
+.head{position:absolute;top:0;bottom:8px;left:0;width:2px;background:var(--red);pointer-events:none;will-change:transform}
+.head::before{content:"";position:absolute;top:0;left:-7px;border:8px solid transparent;border-top:12px solid var(--red);border-bottom:0}
+
+.jump{position:sticky;top:0;z-index:5;background:var(--k);border-bottom:1px solid #3a3a3f}
+.jump .in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.jump a{flex:none;display:flex;align-items:center;min-height:52px;padding:0 13px;font-weight:500;font-size:16px;text-decoration:none;color:var(--dim)}
+.jump a:first-child{padding-left:0}
+.jump a:hover{color:var(--y)}
+section.g{padding-block:clamp(36px,5vw,64px) 0}
+.gh{display:flex;flex-wrap:wrap;gap:6px 32px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.gh p{color:var(--dim);max-width:52ch}
+.wall{display:flex;flex-wrap:wrap;gap:22px 14px}
+.card{flex:var(--a) 1 calc(var(--a)*240px);display:flex;flex-direction:column}
+.card .im{display:block;width:100%;position:relative;aspect-ratio:var(--a);background:var(--p);border-radius:4px;overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.card i{position:absolute;right:0;bottom:0;background:var(--k);font-style:normal;font-size:14px;font-weight:600;padding:3px 9px;font-variant-numeric:tabular-nums}
+.card small{display:block;margin-top:4px;line-height:1.5}
+.card:hover .im{outline:3px solid var(--y)}
+.card strong{display:block;font-weight:600;font-size:17px;line-height:1.25;margin-top:9px}
+.card:hover strong{color:var(--y)}
+
+@media(min-width:901px){main{display:flex;flex-wrap:wrap;column-gap:36px}section.g{flex:var(--s) 1 25%}#brand{flex-basis:100%}#talk,#school{flex-basis:50%}.wall{flex-wrap:nowrap}.card{flex-basis:0}.gh{min-height:92px;align-content:end}#brand .gh{min-height:0}}
+.about{background:var(--y);color:var(--k);margin-top:clamp(48px,7vw,88px);padding-block:clamp(40px,6vw,76px)}
+.about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.about p{font-size:19px;margin-top:16px}
+.about ul{list-style:none;margin:0;padding:0;font:400 clamp(21px,2.3vw,27px)/1.4 "Anek Bangla",sans-serif}
+.about li{padding:11px 0;border-bottom:2px solid var(--k)}
+.about li:first-child{border-top:2px solid var(--k)}
+footer{padding-block:clamp(40px,6vw,72px) 36px}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:24px 0 36px}
+dl div{background:var(--p);padding:18px 20px;border-radius:4px}
+dt{font:600 20px "Anek Bangla",sans-serif}dd{margin:4px 0 0;font-size:19px;overflow-wrap:anywhere}dd a{display:inline-block;padding:8px 0}dd a:hover{color:var(--y)}
+small{font-size:15px;color:var(--dim)}
+
+dialog{border:0;padding:0;margin:0;width:100%;height:100%;max-width:none;max-height:none;background:#0c0c0d;color:var(--w)}
+dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+dialog::backdrop{background:#000}
+dialog video{width:100%;height:100%;object-fit:contain;background:#000}
+.bar{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:14px max(16px,3vw);background:var(--p)}
+.bar h3{margin:0;font-size:21px;font-weight:500;line-height:1.2}
+.bar p{color:var(--dim);font-size:16px;line-height:1.4}
+.bar div:last-child{display:flex;gap:8px;flex:none}
+.bar button{min-height:44px;padding:0 14px;border-radius:3px;background:#3b3b40;font-weight:600}
+.bar button:hover{background:var(--y);color:var(--k)}
+@media(max-width:640px){
+ .hero{grid-template-columns:minmax(0,1fr)}
+ nav a{padding:0 9px}nav a:first-child{padding-left:0}
+ .wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+ .card.wide{grid-column:span 2}
+ .about .in,dl{grid-template-columns:minmax(0,1fr)}
+ .bar{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="top">
+ <header><div class="in">
+  <a class="logo" href="#top" id="top"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="4" fill="#1a1a1c"/><g fill="none" stroke="#e6ee3c" stroke-width="2.4" stroke-linecap="round"><circle cx="10" cy="24" r="3.6"/><circle cx="24" cy="24" r="3.6"/><path d="M12 21 23 7M22 21 11 7"/></g></svg>Md. Nakib Hasan</a>
+  <nav aria-label="মূল মেনু"><a href="#work">কাজ</a><a href="#about">পরিচিতি</a><a href="#contact" id="cnav" hidden>যোগাযোগ</a></nav>
+ </div></header>
+ <div class="in hero">
+  <div>
+   <h1>বিজ্ঞাপন, শর্টস আর মোশন গ্রাফিক্সের ফ্রিল্যান্স ভিডিও এডিটর</h1>
+   <p>বাছাই করা ১২টি কাজ। টাইমলাইনের যেকোনো ক্লিপে চাপ দিলে ভিডিওটি এখানে চলবে।</p>
+   <a class="btn" href="#work">সব কাজ দেখুন</a>
+  </div>
+  <button class="mon" id="mon" aria-label="শব্দসহ ভিডিওটি দেখুন"><video id="mv" muted loop playsinline preload="metadata"></video><span id="ml"></span></button>
+ </div>
+</div>
+<div class="tl"><div class="in sc"><div class="tr" id="tr"><div class="rule"></div><div class="head" id="ph"></div></div></div></div>
+
+<div class="jump" id="work"><div class="in" id="jump"></div></div>
+<main class="in" id="main"></main>
+
+<div class="about" id="about"><div class="in">
+ <div><h2>আমার পরিচিতি</h2>
+  <p>যতদূর মনে পড়ে, ভিডিও এডিটিং আমার ভীষণ ভালোবাসার জায়গা। বিনোদন জগতে কাজ করার আগ্রহও অনেক দিনের।</p>
+  <p>আমি উদ্যমী, নির্ভরযোগ্য এবং খুঁটিনাটির প্রতি যত্নশীল। অন্য সৃজনশীল মানুষের সঙ্গে মিলে সুন্দর গল্প তৈরি করতে আমার ভালো লাগে।</p></div>
+ <ul><li>কালার গ্রেডিং ও কালার আইসোলেশন</li><li>মোশন ট্র্যাকিং ও রোটোস্কোপিং</li><li>চরিত্র ও লেখার অ্যানিমেশন</li><li>সাউন্ড ইফেক্টসহ ট্রানজিশন</li><li>বাংলা ও ইংরেজি টাইটেল এবং ক্যাপশন</li></ul>
+</div></div>
+
+<footer id="contact"><div class="in">
+ <div id="cbox" hidden><h2>আপনার ভিডিও এডিট করাতে চান?</h2><dl id="cl"></dl></div>
+ <small>Md. Nakib Hasan, ফ্রিল্যান্স ভিডিও এডিটর</small>
+</div></footer>
+
+<dialog id="dlg" aria-labelledby="dt"><video id="dv" controls playsinline></video>
+ <div class="bar"><div><h3 id="dt"></h3><p id="dd"></p></div><div><button id="prev">আগেরটি</button><button id="next">পরেরটি</button><button id="shut">বন্ধ করুন</button></div></div>
+</dialog>
+
+<script src="work.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+// Contact details come from CONTACT in work.js. Empty ones are not shown.
+for(const [name,text,link] of CONTACT){if(!text)continue;
+ const d=document.createElement('div'),t=document.createElement('dt'),v=document.createElement('dd'),a=document.createElement('a');
+ t.textContent=name;a.textContent=text;a.href=link;if(link.startsWith('https')){a.target='_blank';a.rel='noopener'}v.append(a);d.append(t,v);$('cl').append(d);$('cbox').hidden=$('cnav').hidden=false}
+const  all=WORK.flatMap(g=>g.items), by=s=>all.findIndex(x=>x.s===s);
+const time=s=>(Math.floor(s/60)+':'+String(s%60).padStart(2,'0')).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// Featured clips: [start column, columns wide, video]. Three timeline tracks.
+const TRACKS=[
+ ['#c3b0f5',[2,5,'rw-islamic-talking-head-videos'],[7,6,'pii-ai-2-december-2027'],[14,5,'pii-ai-location-animation'],[19,6,'pii-ai-text-animation-1']],
+ ['#7fd6b4',[1,7,'kl-nutritional-value-of-vegetables'],[8,6,'kl-method-for-making-grilled-kababs'],[15,5,'rw-bathroom-remodeling'],[20,5,'informative-video']],
+ ['#8fc3f7',[1,6,'rw-commercial'],[7,7,'how-to-make-a-coffee'],[14,5,'kl-showreel'],[19,6,'rw-remodel']]];
+$('ph').insertAdjacentHTML('beforebegin',TRACKS.map(([c,...cl])=>`<div class="row" style="--c:${c}">${cl.map(([a,n,s])=>`<button class="clip" data-s="${s}" aria-pressed="false" style="grid-column:${a}/span ${n};background-image:url(t/${s}.jpg)"><b>${all[by(s)].t}</b></button>`).join('')}</div>`).join(''));
+
+let cur=0;
+function load(s,play){
+ cur=by(s);const w=all[cur];
+ document.querySelectorAll('.clip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.s===s));
+ $('ml').textContent=w.t+' · শব্দসহ দেখুন';
+ $('mv').poster='t/'+s+'.jpg';$('mv').src='v/'+s+'.mp4';
+ if(play)$('mv').play().catch(()=>{});
+}
+$('tr').addEventListener('click',e=>{const c=e.target.closest('.clip');if(c)load(c.dataset.s,true)});
+function tick(){
+ const c=document.querySelector('.clip[aria-pressed=true]'),v=$('mv');
+ if(c){const p=v.duration?v.currentTime/v.duration:0;$('ph').style.transform=`translateX(${c.offsetLeft+p*c.offsetWidth}px)`}
+}
+$('mv').addEventListener('timeupdate',tick);$('mv').addEventListener('loadedmetadata',tick);addEventListener('resize',tick);
+load('rw-remodel',!calm);tick();
+const io=new IntersectionObserver(([e])=>{if($('dlg').open)return;e.isIntersecting&&!calm?$('mv').play().catch(()=>{}):$('mv').pause()});io.observe($('mon'));
+
+$('jump').innerHTML=WORK.map(g=>`<a href="#${g.id}">${g.name}</a>`).join('');
+$('main').innerHTML=WORK.map(g=>`<section class="g" id="${g.id}" style="--s:${g.items.reduce((n,w)=>n+w.a,0)}"><div class="gh"><h2>${g.name}</h2><p>${g.note}</p></div><div class="wall">${g.items.map(w=>`<button class="card${w.a>1?' wide':''}" data-s="${w.s}" style="--a:${w.a}"><span class="im"><img src="t/${w.s}.jpg" alt="" loading="lazy"><i>${time(w.sec)}</i></span><strong>${w.t}</strong><small>${w.d}</small></button>`).join('')}</div></section>`).join('');
+
+function show(i){
+ cur=(i+all.length)%all.length;const w=all[cur];
+ $('dt').textContent=w.t;$('dd').textContent=w.d;
+ $('dv').poster='t/'+w.s+'.jpg';$('dv').src='v/'+w.s+'.mp4';
+ if(!$('dlg').open)$('dlg').showModal();
+ $('mv').pause();$('dv').play().catch(()=>{});
+}
+$('main').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)show(by(c.dataset.s))});
+$('mon').addEventListener('click',()=>show(by(document.querySelector('.clip[aria-pressed=true]').dataset.s)));
+$('prev').onclick=()=>show(cur-1);$('next').onclick=()=>show(cur+1);$('shut').onclick=()=>$('dlg').close();
+$('dlg').addEventListener('close',()=>{$('dv').pause();$('dv').removeAttribute('src');$('dv').load()});
+}
+</script>
+</body>
+</html>
