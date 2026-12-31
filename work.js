@@ -268,19 +268,6 @@ const WORK = [
     "a": 0.562
    },
    {
-    "s": "kl-method-for-frying-fish",
-    "t": {
-     "en": "Crispy Fried Fish",
-     "bn": "মচমচে মাছ ভাজা"
-    },
-    "d": {
-     "en": "An anime-style cook fries a whole fish step by step.",
-     "bn": "অ্যানিমে ধাঁচের রাঁধুনি ধাপে ধাপে আস্ত মাছ ভাজে।"
-    },
-    "sec": 22,
-    "a": 0.562
-   },
-   {
     "s": "kl-method-for-making-noodles",
     "t": {
      "en": "Easy Noodles",
@@ -291,6 +278,19 @@ const WORK = [
      "bn": "ঘরোয়া নুডলসের রেসিপি, শেষ হয় পরিবারের খাবার টেবিলে।"
     },
     "sec": 24,
+    "a": 0.562
+   },
+   {
+    "s": "kl-method-for-frying-fish",
+    "t": {
+     "en": "Crispy Fried Fish",
+     "bn": "মচমচে মাছ ভাজা"
+    },
+    "d": {
+     "en": "An anime-style cook fries a whole fish step by step.",
+     "bn": "অ্যানিমে ধাঁচের রাঁধুনি ধাপে ধাপে আস্ত মাছ ভাজে।"
+    },
+    "sec": 22,
     "a": 0.562
    },
    {
