@@ -62,7 +62,6 @@ section.g{padding-block:clamp(36px,5vw,64px) 0}
 .card strong{display:block;font-weight:600;font-size:17px;line-height:1.25;margin-top:9px}
 .card:hover strong{color:var(--y)}
 
-@media(min-width:901px){main{display:flex;flex-wrap:wrap;column-gap:36px}section.g{flex:var(--s) 1 25%}#brand{flex-basis:100%}#talk,#school{flex-basis:50%}.wall{flex-wrap:nowrap}.card{flex-basis:0}.gh{min-height:92px;align-content:end}#brand .gh{min-height:0}}
 .about{background:var(--y);color:var(--k);margin-top:clamp(48px,7vw,88px);padding-block:clamp(40px,6vw,76px)}
 .about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
 .about p{font-size:19px;margin-top:16px}
@@ -94,3 +93,25 @@ dialog video{width:100%;height:100%;object-fit:contain;background:#000}
  .bar{flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+section.g{display:grid;grid-template-columns:minmax(0,1fr);gap:20px 48px;border-bottom:1px solid #34343a;padding-block:clamp(32px,4.5vw,60px)}
+section.g:last-child{border:0}
+.gh{display:block;margin:0}.gh p{margin-top:10px}
+.more{justify-self:start;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;border-radius:3px;background:var(--y);color:var(--k);font:600 18px "Anek Bangla",sans-serif}
+.more:hover{background:#fff}
+.more::after{content:"";width:9px;height:9px;border:solid;border-width:0 2.5px 2.5px 0;transform:translateY(-3px) rotate(45deg)}
+.more[aria-expanded=true]::after{transform:translateY(3px) rotate(225deg)}
+.card .im{align-self:start}
+@media(max-width:640px){.rest{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:dense;gap:20px 12px}}
+@media(min-width:641px){.rest{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));grid-auto-flow:dense;gap:26px 16px}.rest .wide{grid-column:span 3}}
+@media(min-width:901px){
+ section.g{grid-template-columns:300px minmax(0,1fr);grid-template-rows:auto 1fr}
+ .gh{grid-column:1}.gh h2{font-size:34px}
+ .more{grid-column:1;grid-row:2;align-self:start}
+ .lead{grid-column:2;grid-row:1/span 2;flex-wrap:nowrap;gap:20px;max-width:calc(var(--s)*400px + 20px)}
+ .lead .card{flex:var(--a) 1 0}
+ .lead.tall{max-width:none}
+ .lead.tall .card{flex:1 1 0;flex-direction:row;gap:18px;align-items:end}
+ .lead.tall .im{flex:0 0 225px}
+ .rest{grid-column:1/-1;margin-top:12px}
+}
