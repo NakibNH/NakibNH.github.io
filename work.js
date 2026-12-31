@@ -20,7 +20,7 @@ const WORK = [
    {
     "s": "how-to-make-a-coffee",
     "t": {
-     "en": "How to make a coffee",
+     "en": "How to Make a Coffee",
      "bn": "কফি বানানোর গল্প"
     },
     "d": {
@@ -33,7 +33,7 @@ const WORK = [
    {
     "s": "kl-showreel",
     "t": {
-     "en": "Kitchen Lookup showreel",
+     "en": "Kitchen Lookup Showreel",
      "bn": "কিচেন লুকআপ শোরিল"
     },
     "d": {
@@ -46,7 +46,7 @@ const WORK = [
    {
     "s": "pepsi-ads-made-by-me",
     "t": {
-     "en": "Pepsi concept ad",
+     "en": "Pepsi Concept Ad",
      "bn": "পেপসির কনসেপ্ট বিজ্ঞাপন"
     },
     "d": {
@@ -73,7 +73,7 @@ const WORK = [
    {
     "s": "rw-information-content",
     "t": {
-     "en": "The friend request",
+     "en": "The Friend Request",
      "bn": "ফ্রেন্ড রিকোয়েস্ট"
     },
     "d": {
@@ -86,7 +86,7 @@ const WORK = [
    {
     "s": "rw-cinematic-video",
     "t": {
-     "en": "Building, shipping, resetting",
+     "en": "Building, Shipping, Resetting",
      "bn": "কাজ, পার্সেল আর বিশ্রাম"
     },
     "d": {
@@ -112,7 +112,7 @@ const WORK = [
    {
     "s": "rw-islamic-talking-head-videos",
     "t": {
-     "en": "Islamic talk",
+     "en": "Islamic Talk",
      "bn": "ইসলামিক আলোচনা"
     },
     "d": {
@@ -125,7 +125,7 @@ const WORK = [
    {
     "s": "informative-video",
     "t": {
-     "en": "Studio explainer",
+     "en": "Studio Explainer",
      "bn": "স্টুডিও থেকে তথ্যভিত্তিক ভিডিও"
     },
     "d": {
@@ -138,7 +138,7 @@ const WORK = [
    {
     "s": "rw-islamic-talking-head-videos-2",
     "t": {
-     "en": "Lost in translation",
+     "en": "Lost in Translation",
      "bn": "অনুবাদে যা হারায়"
     },
     "d": {
@@ -151,7 +151,7 @@ const WORK = [
    {
     "s": "chatgpt",
     "t": {
-     "en": "What ChatGPT can do",
+     "en": "What ChatGPT Can Do",
      "bn": "ChatGPT দিয়ে যা যা হয়"
     },
     "d": {
@@ -178,7 +178,7 @@ const WORK = [
    {
     "s": "rw-remodel",
     "t": {
-     "en": "Dirt lot to sports court",
+     "en": "Dirt Lot to Sports Court",
      "bn": "খালি মাটি থেকে খেলার কোর্ট"
     },
     "d": {
@@ -191,7 +191,7 @@ const WORK = [
    {
     "s": "rw-bathroom-remodeling",
     "t": {
-     "en": "Bathroom makeover",
+     "en": "Bathroom Makeover",
      "bn": "বাথরুমের নতুন রূপ"
     },
     "d": {
@@ -204,7 +204,7 @@ const WORK = [
    {
     "s": "rw-ai-video",
     "t": {
-     "en": "Building the court",
+     "en": "Building the Court",
      "bn": "কোর্ট তৈরির ধাপ"
     },
     "d": {
@@ -217,7 +217,7 @@ const WORK = [
    {
     "s": "kl-before-and-after-remodeling-the-kitchen",
     "t": {
-     "en": "Kitchen before and after",
+     "en": "Kitchen Before and After",
      "bn": "রান্নাঘর: আগে ও পরে"
     },
     "d": {
@@ -230,7 +230,7 @@ const WORK = [
    {
     "s": "kl-how-to-organize-your-kitchen",
     "t": {
-     "en": "Organize a small kitchen",
+     "en": "Organize a Small Kitchen",
      "bn": "ছোট রান্নাঘর গোছানো"
     },
     "d": {
@@ -257,7 +257,7 @@ const WORK = [
    {
     "s": "kl-nutritional-value-of-vegetables",
     "t": {
-     "en": "Broccoli chef",
+     "en": "Broccoli Chef",
      "bn": "ব্রকলি শেফ"
     },
     "d": {
@@ -270,7 +270,7 @@ const WORK = [
    {
     "s": "kl-method-for-frying-fish",
     "t": {
-     "en": "Crispy fried fish",
+     "en": "Crispy Fried Fish",
      "bn": "মচমচে মাছ ভাজা"
     },
     "d": {
@@ -283,7 +283,7 @@ const WORK = [
    {
     "s": "kl-method-for-making-noodles",
     "t": {
-     "en": "Easy noodles",
+     "en": "Easy Noodles",
      "bn": "সহজ নুডলস"
     },
     "d": {
@@ -296,7 +296,7 @@ const WORK = [
    {
     "s": "kl-how-to-fry-fish",
     "t": {
-     "en": "Fish fry with a little chef",
+     "en": "Fish Fry with a Little Chef",
      "bn": "ছোট শেফের মাছ ভাজা"
     },
     "d": {
@@ -323,7 +323,7 @@ const WORK = [
    {
     "s": "pii-ai-1-december-admission",
     "t": {
-     "en": "December admission",
+     "en": "December Admission",
      "bn": "ডিসেম্বরের ভর্তি"
     },
     "d": {
@@ -336,7 +336,7 @@ const WORK = [
    {
     "s": "pii-ai-animated-video-final",
     "t": {
-     "en": "A day at school",
+     "en": "A Day at School",
      "bn": "স্কুলে একটি দিন"
     },
     "d": {
@@ -349,7 +349,7 @@ const WORK = [
    {
     "s": "pii-ai-fatema",
     "t": {
-     "en": "Fatema’s class",
+     "en": "Fatema’s Class",
      "bn": "ফাতেমার ক্লাস"
     },
     "d": {
@@ -362,7 +362,7 @@ const WORK = [
    {
     "s": "pii-ai-text-animation",
     "t": {
-     "en": "Yes, it is possible",
+     "en": "Yes, It Is Possible",
      "bn": "হ্যাঁ, সম্ভব!"
     },
     "d": {
@@ -375,7 +375,7 @@ const WORK = [
    {
     "s": "pii-ai-28-12-2026",
     "t": {
-     "en": "Admission open, session 2027",
+     "en": "Admission Open, Session 2027",
      "bn": "সেশন ২০২৭-এ ভর্তি"
     },
     "d": {
@@ -388,7 +388,7 @@ const WORK = [
    {
     "s": "pii-ai-12-12-2026",
     "t": {
-     "en": "A tour of the school",
+     "en": "A Tour of the School",
      "bn": "স্কুল ঘুরে দেখা"
     },
     "d": {
@@ -401,7 +401,7 @@ const WORK = [
    {
     "s": "pii-ai-text-animation-1",
     "t": {
-     "en": "Admissions open",
+     "en": "Admissions Open",
      "bn": "ভর্তি চলছে"
     },
     "d": {
@@ -414,7 +414,7 @@ const WORK = [
    {
     "s": "pii-ai-location-animation",
     "t": {
-     "en": "Directions to the school",
+     "en": "Directions to the School",
      "bn": "স্কুলে আসার পথ"
     },
     "d": {
@@ -427,7 +427,7 @@ const WORK = [
    {
     "s": "pii-ai-2-december-2027",
     "t": {
-     "en": "Grand opening invitation",
+     "en": "Grand Opening Invitation",
      "bn": "শুভ উদ্বোধনের আমন্ত্রণ"
     },
     "d": {
@@ -440,7 +440,7 @@ const WORK = [
    {
     "s": "pii-ai-book-festivals-2-jan-2027",
     "t": {
-     "en": "Book festival",
+     "en": "Book Festival",
      "bn": "বই উৎসব"
     },
     "d": {
@@ -453,7 +453,7 @@ const WORK = [
    {
     "s": "pii-ai-text-animation-2",
     "t": {
-     "en": "December free classes",
+     "en": "December Free Classes",
      "bn": "ডিসেম্বরের ফ্রি ক্লাস"
     },
     "d": {
@@ -466,7 +466,7 @@ const WORK = [
    {
     "s": "pii-ai-teacher-video",
     "t": {
-     "en": "Teachers speak",
+     "en": "Teachers Speak",
      "bn": "শিক্ষকদের কথা"
     },
     "d": {
@@ -479,7 +479,7 @@ const WORK = [
    {
     "s": "pii-ai-admission-form",
     "t": {
-     "en": "How to apply online",
+     "en": "How to Apply Online",
      "bn": "অনলাইনে ভর্তির আবেদন"
     },
     "d": {
@@ -492,7 +492,7 @@ const WORK = [
    {
     "s": "pii-ai-lamppost-banner",
     "t": {
-     "en": "Street banner",
+     "en": "Street Banner",
      "bn": "রাস্তার ব্যানার"
     },
     "d": {
@@ -519,7 +519,7 @@ const WORK = [
    {
     "s": "butterflies-animation-advanced-with-birds",
     "t": {
-     "en": "Butterfly name reveal",
+     "en": "Butterfly Name Reveal",
      "bn": "প্রজাপতির আলোয় নাম"
     },
     "d": {
@@ -545,7 +545,7 @@ const WORK = [
    {
     "s": "title-intro-template",
     "t": {
-     "en": "Title and intro template",
+     "en": "Title and Intro Template",
      "bn": "টাইটেল ও ইন্ট্রো"
     },
     "d": {
@@ -558,7 +558,7 @@ const WORK = [
    {
     "s": "audio-spectrum",
     "t": {
-     "en": "Audio spectrum",
+     "en": "Audio Spectrum",
      "bn": "অডিও স্পেকট্রাম"
     },
     "d": {
@@ -571,7 +571,7 @@ const WORK = [
    {
     "s": "butterflies-animation-basic",
     "t": {
-     "en": "Butterfly loop",
+     "en": "Butterfly Loop",
      "bn": "উড়ন্ত প্রজাপতি"
     },
     "d": {
