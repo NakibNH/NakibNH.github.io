@@ -147,19 +147,6 @@ const WORK = [
     },
     "sec": 60,
     "a": 0.562
-   },
-   {
-    "s": "chatgpt",
-    "t": {
-     "en": "What ChatGPT Can Do",
-     "bn": "ChatGPT দিয়ে যা যা হয়"
-    },
-    "d": {
-     "en": "A narrated list video covering scripts, content ideas, design and more.",
-     "bn": "স্ক্রিপ্ট, কনটেন্ট আইডিয়া, ডিজাইনসহ নানা ব্যবহারের তালিকা, বর্ণনাসহ।"
-    },
-    "sec": 76,
-    "a": 1.778
    }
   ]
  },
