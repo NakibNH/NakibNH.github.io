@@ -84,16 +84,16 @@ const WORK = [
     "a": 1.778
    },
    {
-    "s": "rw-cinematic-video",
+    "s": "rw-islamic-talking-head-videos",
     "t": {
-     "en": "Building, Shipping, Resetting",
-     "bn": "কাজ, পার্সেল আর বিশ্রাম"
+     "en": "Islamic Talk",
+     "bn": "ইসলামিক আলোচনা"
     },
     "d": {
-     "en": "A quiet day-in-the-life piece that ends on the beach at sunset.",
-     "bn": "একটি দিনের শান্ত গল্প, শেষ হয় সূর্যাস্তের সৈকতে।"
+     "en": "Captions, library scenes and calligraphy that follow the speaker’s words.",
+     "bn": "বক্তার কথার সঙ্গে ক্যাপশন, লাইব্রেরির দৃশ্য আর ক্যালিগ্রাফি।"
     },
-    "sec": 49,
+    "sec": 60,
     "a": 0.562
    },
    {
@@ -110,14 +110,27 @@ const WORK = [
     "a": 1.778
    },
    {
-    "s": "rw-islamic-talking-head-videos",
+    "s": "rw-cinematic-video",
     "t": {
-     "en": "Islamic Talk",
-     "bn": "ইসলামিক আলোচনা"
+     "en": "Building, Shipping, Resetting",
+     "bn": "কাজ, পার্সেল আর বিশ্রাম"
     },
     "d": {
-     "en": "Captions, library scenes and calligraphy that follow the speaker’s words.",
-     "bn": "বক্তার কথার সঙ্গে ক্যাপশন, লাইব্রেরির দৃশ্য আর ক্যালিগ্রাফি।"
+     "en": "A quiet day-in-the-life piece that ends on the beach at sunset.",
+     "bn": "একটি দিনের শান্ত গল্প, শেষ হয় সূর্যাস্তের সৈকতে।"
+    },
+    "sec": 49,
+    "a": 0.562
+   },
+   {
+    "s": "rw-islamic-talking-head-videos-2",
+    "t": {
+     "en": "Lost in Translation",
+     "bn": "অনুবাদে যা হারায়"
+    },
+    "d": {
+     "en": "A captioned talking-head short about scripture and translation.",
+     "bn": "ধর্মগ্রন্থ ও অনুবাদ নিয়ে ক্যাপশনসহ ছোট আলোচনা।"
     },
     "sec": 60,
     "a": 0.562
@@ -134,19 +147,6 @@ const WORK = [
     },
     "sec": 18,
     "a": 1.778
-   },
-   {
-    "s": "rw-islamic-talking-head-videos-2",
-    "t": {
-     "en": "Lost in Translation",
-     "bn": "অনুবাদে যা হারায়"
-    },
-    "d": {
-     "en": "A captioned talking-head short about scripture and translation.",
-     "bn": "ধর্মগ্রন্থ ও অনুবাদ নিয়ে ক্যাপশনসহ ছোট আলোচনা।"
-    },
-    "sec": 60,
-    "a": 0.562
    }
   ]
  },
@@ -176,6 +176,19 @@ const WORK = [
     "a": 0.562
    },
    {
+    "s": "kl-how-to-organize-your-kitchen",
+    "t": {
+     "en": "Organize a Small Kitchen",
+     "bn": "ছোট রান্নাঘর গোছানো"
+    },
+    "d": {
+     "en": "Quick storage tips for small kitchens, captioned in Bangla.",
+     "bn": "ছোট রান্নাঘরে জিনিস গুছিয়ে রাখার সহজ উপায়, বাংলা ক্যাপশনসহ।"
+    },
+    "sec": 12,
+    "a": 0.562
+   },
+   {
     "s": "rw-bathroom-remodeling",
     "t": {
      "en": "Bathroom Makeover",
@@ -186,19 +199,6 @@ const WORK = [
      "bn": "আগের দৃশ্য মলিন রঙে, পরের দৃশ্য উজ্জ্বল আলোয়। পার্থক্যটা এক নজরেই বোঝা যায়।"
     },
     "sec": 14,
-    "a": 0.562
-   },
-   {
-    "s": "rw-ai-video",
-    "t": {
-     "en": "Building the Court",
-     "bn": "কোর্ট তৈরির ধাপ"
-    },
-    "d": {
-     "en": "An aerial build sequence that turns a dirt lot into a finished tennis court.",
-     "bn": "ওপর থেকে দেখা খালি জমি ধাপে ধাপে টেনিস কোর্ট হয়ে ওঠে।"
-    },
-    "sec": 8,
     "a": 0.562
    },
    {
@@ -215,16 +215,16 @@ const WORK = [
     "a": 0.562
    },
    {
-    "s": "kl-how-to-organize-your-kitchen",
+    "s": "rw-ai-video",
     "t": {
-     "en": "Organize a Small Kitchen",
-     "bn": "ছোট রান্নাঘর গোছানো"
+     "en": "Building the Court",
+     "bn": "কোর্ট তৈরির ধাপ"
     },
     "d": {
-     "en": "Quick storage tips for small kitchens, captioned in Bangla.",
-     "bn": "ছোট রান্নাঘরে জিনিস গুছিয়ে রাখার সহজ উপায়, বাংলা ক্যাপশনসহ।"
+     "en": "An aerial build sequence that turns a dirt lot into a finished tennis court.",
+     "bn": "ওপর থেকে দেখা খালি জমি ধাপে ধাপে টেনিস কোর্ট হয়ে ওঠে।"
     },
-    "sec": 12,
+    "sec": 8,
     "a": 0.562
    }
   ]
