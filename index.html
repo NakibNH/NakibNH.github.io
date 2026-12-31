@@ -188,13 +188,22 @@ function show(i){
  cur=(i+all.length)%all.length;const w=all[cur];
  $('dt').textContent=w.t;$('dd').textContent=w.d;
  $('dv').poster='t/'+w.s+'.jpg';$('dv').src='v/'+w.s+'.mp4';
+ // The open player is one history entry, so Back closes it instead of leaving the site.
+ const st={clip:w.s};
+ try{history.state?.clip?history.replaceState(st,''):history.pushState(st,'')}catch{}
  if(!$('dlg').open)$('dlg').showModal();
  $('mv').pause();$('dv').play().catch(()=>{});
 }
 $('main').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)show(by(c.dataset.s))});
 $('mon').addEventListener('click',()=>show(by(document.querySelector('.clip[aria-pressed=true]').dataset.s)));
 $('prev').onclick=()=>show(cur-1);$('next').onclick=()=>show(cur+1);$('shut').onclick=()=>$('dlg').close();
-$('dlg').addEventListener('close',()=>{$('dv').pause();$('dv').removeAttribute('src');$('dv').load()});
+$('dlg').addEventListener('close',()=>{$('dv').pause();$('dv').removeAttribute('src');$('dv').load();
+ if(history.state?.clip)history.back()});
+function sync(){
+ const i=history.state?.clip?by(history.state.clip):-1;
+ if(i>=0)show(i);else if($('dlg').open)$('dlg').close();
+}
+addEventListener('popstate',sync);sync();
 }
 </script>
 </body>
